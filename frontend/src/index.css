@@ -1,0 +1,4 @@
+@import "./lib/index.css";
+
+/* This file exists so imports like './index.css' resolve correctly.
+   The real Tailwind styles live in src/lib/index.css. */
