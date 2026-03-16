@@ -1,73 +1,105 @@
-# Welcome to your Lovable project
+# Lucky Fashion Wear (Frontend)
 
-## Project info
+This repository contains the frontend application for the Lucky Fashion Wear storefront.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+The frontend is designed to work with the backend API in `../server`.
 
-## How can I edit this code?
+It is a Vite + React + TypeScript project using shadcn-ui and Tailwind CSS.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## ✅ Quick start (local development)
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# 1) Install dependencies
+npm install
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 2) Start the dev server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Then open the URL shown in the terminal (usually http://localhost:5173).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 🧰 Available scripts
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+| Command | Description |
+|--------|-------------|
+| `npm run dev` | Start dev server with hot reload |
+| `npm run build` | Build production assets |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint checks |
+| `npm run test` | Run unit tests (Vitest) |
+| `npm run test:watch` | Run tests in watch mode |
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 🧩 Tech stack
 
-- Vite
+- React 18
 - TypeScript
-- React
-- shadcn-ui
+- Vite
 - Tailwind CSS
+- shadcn-ui (Radix + Tailwind components)
+- React Router (v6)
+- React Query
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## 📁 Project structure (key folders)
 
-## Can I connect a custom domain to my Lovable project?
+- `src/` – application source code
+  - `components/` – reusable UI components
+  - `pages/` – route/page components
+  - `lib/` – utilities and shared helpers
+  - `context/` – React context providers
+  - `data/` – static data fixtures
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🔍 Notes
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- If you need environment variables, add them to a `.env` file at the project root.
+- This frontend is intended to be used alongside the backend API located in `../server`.
+- By default the frontend expects the API at `http://localhost:5000/api`.
+
+---
+
+## 🧩 Backend (API)
+
+The backend is located in the `server/` folder and provides the REST API used by this frontend.
+
+To run the backend:
+
+```sh
+cd ../server
+npm install
+npm run dev
+```
+
+---
+
+## 📦 Building for production
+
+```sh
+npm run build
+```
+
+The production-ready assets are generated in `dist/`.
+
+---
+
+## 🛠 Troubleshooting
+
+If you run into issues:
+
+1. Ensure you are using a supported Node.js LTS version (>= 18).
+2. Delete `node_modules/` and reinstall:
+
+```sh
+rm -rf node_modules package-lock.json
+npm install
+```
+
+3. If the dev server fails to start, check the terminal output for errors.
